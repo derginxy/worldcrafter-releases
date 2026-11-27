@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "alpha",
+  "version": "0.1.0-alpha.4",
+  "min_version": "0.1.0-alpha.1",
+  "released_at": "2026-11-27T12:57:47Z",
+  "notes_url": "https://github.com/derginxy/worldcrafter-releases/releases/tag/v0.1.0-alpha.4",
+  "assets": {
+    "linux-x86_64": { "url": "https://github.com/derginxy/worldcrafter-releases/releases/download/v0.1.0-alpha.4/worldcrafter-0.1.0-linux-x86_64.tar.gz", "sha256": "88b57739b675669dfda6839d4fe36810b60282f33b5549bbded816607a3d98fe" },
+    "macos-aarch64": { "url": "https://github.com/derginxy/worldcrafter-releases/releases/download/v0.1.0-alpha.4/worldcrafter-0.1.0-macos-aarch64.tar.gz", "sha256": "289d3ee2cd3a0c31dbd8bec39a55f630f6c9a67d5731dfc07851a8f4cf7ae494" },
+    "windows-x86_64": { "url": "https://github.com/derginxy/worldcrafter-releases/releases/download/v0.1.0-alpha.4/worldcrafter-0.1.0-windows-x86_64.zip", "sha256": "35c2d37c69a0382c7a651db3ab03a00c9064036755e5085ae7ae1070c17ad2c0" }
+  }
+}
